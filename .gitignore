@@ -1,0 +1,27 @@
+# Keil uVision build output
+OBJ/
+USER/Listings/
+USER/DebugConfig/
+
+# Keil user-specific files
+*.uvguix.*
+*.uvoptx
+
+# Compiled objects
+*.o
+*.d
+*.crf
+*.axf
+*.htm
+*.lnp
+*.sct
+*.dep
+*.lst
+*.map
+*.build_log.htm
+
+# IDE temp files
+*.bak
+*.dep
+__pycache__/
+*.pyc
